@@ -1,7 +1,6 @@
-## Supported Institutions
 Here's a list of institutions which are currently supported by Gecko420. Know a institution which uses the Echo360 Capture System? Just submit an issue.
 
-# Australian Universities
+# Australian Instituions
 ## New South Wales
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
