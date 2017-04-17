@@ -9,7 +9,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Macquarie University | N/A | Not Yet Tested | N/A |
-| The University of New South Wales | N/A | Not Yet Tested | N/A |
+| The University of New South Wales (UNSW) | N/A | Not Yet Tested | N/A |
 | University of Canberra | 2016 | Not Supported | N/A |
 | University of Sydney | N/A | Not Yet Tested. | Possibly Echo360 through Blackboard LMS, meaning it is currently unsupported |
 
@@ -26,8 +26,8 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | La Trobe University | N/A | Not Yet Tested | N/A |
 | Royal Melbourne Institute of Technology (RMIT) | N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
 | Swinburne University | N/A | Not Yet Tested | N/A |
-| The University of Melbourne| N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
-| University of Tasmania | 2017 | Should be supported, need verification | N/A |
+| The University of Melbourne (UniMelb/UoM)| N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
+| University of Tasmania (UoT) | 2017 | Should be supported, need verification | N/A |
 
 ## Western Australia
 | Institution | Echo360 Version | Status | Notes |
