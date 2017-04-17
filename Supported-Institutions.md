@@ -5,11 +5,12 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 |-------------|-----------------|--------| ------ |
 | Australian Catholic University (ACU) | N/A | Not Yet Tested | N/A |
  
-## New South Wales
+## New South Wales/Australian Capital Territory
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Macquarie University | N/A | Not Yet Tested | N/A |
 | The University of New South Wales | N/A | Not Yet Tested | N/A |
+| University of Canberra | 2016 | Not Supported | N/A |
 
 ## Queensland
 | Institution | Echo360 Version | Status | Notes |
