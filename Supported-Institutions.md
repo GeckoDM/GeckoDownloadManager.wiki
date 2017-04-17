@@ -1,6 +1,13 @@
 ## Supported Institutions
 Here's a list of institutions which are currently supported by Gecko420. Know a institution which uses the Echo360 Capture System? Just submit an issue.
 
+# Australian Universities
+## New South Wales
+| Institution | Echo360 Version | Status | Notes |
+|-------------|-----------------|--------| ------ |
+| ![UNSW](http://www.marketingservices.unsw.edu.au/sites/all/themes/marketing/logo.png) | N/A | Not Yet Tested | N/A |
+ 
+## Victoria
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | ![Monash University](http://www.monash.edu/__data/assets/git_bridge/0006/509343/deploy/mysource_files/monash-logo-mono.svg) | 2017 | Working | Releasing in v0.1.0 on 20/4/2017 |
