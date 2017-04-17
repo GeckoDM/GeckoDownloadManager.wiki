@@ -17,7 +17,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 |-------------|-----------------|--------| ------ |
 | Queensland University of Technology (QUT) | N/A | Not Yet Tested | N/A |
  
-## Victoria
+## Victoria/Tasmania
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Deakin University | N/A | Not Yet Tested | N/A |
@@ -26,7 +26,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Royal Melbourne Institute of Technology (RMIT) | N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
 | Swinburne University | N/A | Not Yet Tested | N/A |
 | The University of Melbourne| N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
-
+| University of Tasmania | 2017 | Should be supported, need verification | N/A |
 
 ## Western Australia
 | Institution | Echo360 Version | Status | Notes |
