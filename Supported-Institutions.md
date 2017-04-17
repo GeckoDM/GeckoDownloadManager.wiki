@@ -18,3 +18,8 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | ![The University of Melbourne](https://upload.wikimedia.org/wikipedia/en/1/10/University_of_Melbourne_logo.png) | N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
 | ![RMIT](http://mams.rmit.edu.au/pydyrxvec44m.png) | N/A | Not Yet tested | N/A |
 | ![Deakin](https://upload.wikimedia.org/wikipedia/en/thumb/5/5e/Deakin_University_Logo.png/200px-Deakin_University_Logo.png) | N/A | Not Yet Tested | N/A |
+
+## Western Australia
+| Institution | Echo360 Version | Status | Notes |
+|-------------|-----------------|--------| ------ |
+| <img src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b9/Curtin_University_Logo.svg/1280px-Curtin_University_Logo.svg.png" width="40%" /> | N/A | Not Yet Tested | N/A |
