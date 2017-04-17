@@ -14,7 +14,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 ## Queensland
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
-| The University of New South Wales | N/A | Not Yet Tested | N/A |
+| Queensland University of Technology (QUT) | N/A | Not Yet Tested | N/A |
  
 ## Victoria
 | Institution | Echo360 Version | Status | Notes |
