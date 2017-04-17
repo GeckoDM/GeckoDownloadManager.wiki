@@ -1,5 +1,7 @@
 Here's a list of institutions which are currently supported by Gecko420. Know a institution which uses the Echo360 Capture System? Just submit an issue.
 
+
+
 # Australian Institutions
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
@@ -33,3 +35,8 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Curtin University| N/A | Not Yet Tested | N/A |
+
+# United Kingdom (UK)/Great Britain (GB) Institutions
+| Institution | Echo360 Version | Status | Notes |
+|-------------|-----------------|--------| ------ |
+| London School of Economics | N/A | Not Yet Tested | N/A |
