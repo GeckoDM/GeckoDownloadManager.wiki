@@ -5,7 +5,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 ## New South Wales
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
-| ![UNSW](http://www.marketingservices.unsw.edu.au/sites/all/themes/marketing/logo.png) | N/A | Not Yet Tested | N/A |
+| ![UNSW](https://www.dst.defence.gov.au/sites/default/files/articles/news/unsw-400x300.png) | N/A | Not Yet Tested | N/A |
  
 ## Victoria
 | Institution | Echo360 Version | Status | Notes |
