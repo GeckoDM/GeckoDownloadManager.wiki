@@ -8,6 +8,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 ## New South Wales
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
+| Macquarie University | N/A | Not Yet Tested | N/A |
 | The University of New South Wales | N/A | Not Yet Tested | N/A |
 
 ## Queensland
