@@ -23,6 +23,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Monash University | 2017 | Working | Releasing in v0.1.0 on 20/4/2017 |
 | La Trobe University | N/A | Not Yet Tested | N/A |
 | Royal Melbourne Institute of Technology (RMIT) | N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
+| Swinburne University | N/A | Not Yet Tested | N/A |
 | The University of Melbourne| N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
 
 
