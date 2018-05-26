@@ -24,11 +24,11 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Deakin University | N/A | Not Yet Tested | N/A |
-| Monash University | 2017 | Working | Releasing in v0.1.0 on 20/4/2017 |
+| Monash University | 2017 | Working | Released in v0.1.0 on 20/4/2017 |
 | La Trobe University | N/A | Not Yet Tested | N/A |
 | Royal Melbourne Institute of Technology (RMIT) | N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
 | Swinburne University | N/A | Not Yet Tested | N/A |
-| The University of Melbourne (UniMelb/UoM)| N/A | Not Working (LMS Not Supported) | Awaiting potential solution and need verification |
+| The University of Melbourne (UniMelb/UoM)| N/A | Working | Released in v0.3.6 in May 2018 |
 | Australian Catholic University (ACU) | N/A | Not Yet Tested | N/A |
 
 
