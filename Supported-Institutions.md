@@ -41,3 +41,9 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Curtin University| N/A | Not Yet Tested | N/A |
+
+# UK Institutions
+
+# US Institutions
+
+# Other
