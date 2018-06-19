@@ -6,7 +6,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | Macquarie University | 2017 | Being Tested | N/A |
-| The University of New South Wales (UNSW) | N/A | Not Yet Tested | N/A |
+| The University of New South Wales (UNSW) | N/A | Being Tested | Patch released in v0.3.8 and v0.3.9, need confirmation for fully working. |
 | University of Sydney | N/A | Not Yet Tested. | Possibly Echo360 through Blackboard LMS, meaning it is currently unsupported |
 | University of Technology Sydney  | N/A | Not Yet Tested. | N/A |
 
