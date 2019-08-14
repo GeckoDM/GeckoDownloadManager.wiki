@@ -14,6 +14,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | University of Canberra | 2016 | Not Supported | N/A |
+| Australian National University | N/A | Supported | Confirmed Working in [#61](https://github.com/GeckoDM/GeckoDownloadManager/issues/61) |
 
 ## Queensland
 | Institution | Echo360 Version | Status | Notes |
