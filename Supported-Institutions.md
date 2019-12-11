@@ -47,6 +47,7 @@ Here's a list of institutions which are currently supported by Gecko420. Know a 
 | Institution | Echo360 Version | Status | Notes |
 |-------------|-----------------|--------| ------ |
 | The University of Edinburgh | 2018 | Confirmed Working | N/A |
+| [University of Nottingham](https://www.nottingham.ac.uk/) | 2018/2019 | Confirmed Working | see #62 |
 
 # US Institutions
 
